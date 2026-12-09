@@ -1,7 +1,7 @@
 """SOL Tomorrow: one exact SOL/USD call for tomorrow, one catalyst.
 
-Grounded Dec 9, 2026 ~22:52 WIB: SOL ~$62.66 (+6.2% today),
-24h range $58.60-$63.27, Dec 8 low $58.58, Dec 6 low $56.49.
+Grounded Dec 9, 2026 ~22:52 WIB (15:52 UTC): SOL ~$62.66 (+6.2% today),
+24h range $58.60-$63.27, Dec 8 low $58.58, Dec 6 low $56.49, Dec 6 high $63.00.
 FOMC decision 2pm ET today: 25bp cut to 3.50-3.75% ~90% priced,
 consensus "hawkish cut" with dot plot holding one 2026 cut.
 Call: the cut is front-run, $63 rejected twice, so tomorrow fades
