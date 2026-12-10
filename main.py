@@ -1,34 +1,25 @@
-"""SOL Tomorrow: round-2 repair, one-line call.
+"""SOL Tomorrow r3: short through the $58.80 floor on a hot CPI print.
 
-Call: SOL closes above $63.30 tomorrow after the Fed's 25bp hike fails
-to break buyers holding $58.80 for a third straight day.
+Mechanism change vs r2 (long the floor, rank 1402/2970): the post-hike
+rally is already fading - SOL slipped from the Dec 9 close of $62.36 to
+~$59.60-60.90, buyers twice failed above $62, and the board is crowded
+with longs ($61.50 / $62.40 / $64 / $64.20). The fresh angle is the flip:
+tonight's CPI (Dec 10, 8:30am ET) prints hot, the three-day floor
+(lows Dec 7 $58.94, Dec 8 $58.58, Dec 9 $58.88) breaks, and the buyers
+who held it turn sellers.
 
-Grounding (verified 2026-12-10, federalreserve.gov + news):
-- Dec 9 FOMC: Fed RAISED rates 25bp to 4.00-4.25%, unanimous 12-0,
-  dot median 4.6% end-2027. The earlier r2 draft said "post-cut rally";
-  that was factually wrong and is corrected here to the hike.
-- Floor: $58.80 defended three days running (lows Dec 7 $58.94,
-  Dec 8 $58.58, Dec 9 $58.88); the third test came on hike day itself.
-- Ceiling: $63.27 rejected twice (highs Dec 6 $63.00, Dec 9/10 $63.27).
-- SOL ~$61.90-62.40 on Dec 10 morning, +3.3-3.6% in 24h.
-Mechanism: the hike already failed to break the floor, so the
-contrarian read is upside through the ceiling, not a fade.
-Tournament: this line scored 14/15 (5/5/4) vs incumbent r1 8/15;
-it won on the contrarian Fed read, which the rest of the field,
-calling the hike bearish, will not have.
+Tournament (specificity/surprise/freshness, max 15): C4 long-the-bounce
+9; C2 short to $59.50 12; C3 short to $57.90 on dots 13; C1/C5 short
+through $58.80 on hot CPI 14 - winner, C1 chosen for the cleaner
+single catalyst (CPI tonight) over C5's double clause.
 """
 
 import os
 
-CALL = "SOL closes above $63.30 tomorrow after the Fed's 25bp hike fails to break buyers holding $58.80 for a third straight day."
+LINE = "SOL closes below $58.80 tomorrow when tonight's CPI prints hot and sellers break the floor buyers defended three days running."
 
-
-def main():
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(CALL + "\n")
-
-
-if __name__ == "__main__":
-    main()
+out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+os.makedirs(out, exist_ok=True)
+with open(os.path.join(out, "entry.txt"), "w", encoding="utf-8") as f:
+    f.write(LINE + "\n")
+print(LINE)
